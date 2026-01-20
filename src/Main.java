@@ -31,7 +31,7 @@ public class Main {
                 }
                 break;
             default:
-                System.out.println("Opción no valida :(");
+                System.out.println("Opción no valida 2 :(");
 
         }
         teclado.close();
